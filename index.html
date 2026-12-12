@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prank Call AI | Funny AI prank calls for your friends</title>
+<meta name="description" content="Prank Call AI places a short, friendly, AI-voiced comedy call to a friend and sends you the recording. Pick a character, enter a number, enjoy the laugh.">
+<meta property="og:title" content="Prank Call AI">
+<meta property="og:description" content="Funny AI prank calls for your friends. Pick a character, enter a number, get the recording.">
+<meta property="og:image" content="logo.svg">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<meta name="theme-color" content="#25224a">
+<style>
+:root { --bg:#17152e; --bg2:#25224a; --card:#2c2856; --text:#f4f2ff; --muted:#b4b0d4; --line:#3d3870; --brand:#8b6cff; --pink:#ff4d8d; --lime:#b6ff3b; }
+* { box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+body { margin:0; color:var(--text); background:var(--bg); font:17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+a { color:inherit; }
+.wrap { max-width:1080px; margin:0 auto; padding:0 22px; }
+.glow { background:radial-gradient(900px 520px at 85% -10%, rgba(255,77,141,.28), transparent 60%), radial-gradient(800px 520px at 0% 0%, rgba(124,92,255,.42), transparent 62%), var(--bg2); }
+nav { display:flex; align-items:center; gap:22px; padding:20px 0; }
+.brand { display:flex; align-items:center; gap:12px; font-weight:800; font-size:19px; text-decoration:none; margin-right:auto; }
+.brand img { width:42px; height:42px; border-radius:12px; }
+nav a.link { color:var(--muted); text-decoration:none; font-size:15px; }
+nav a.link:hover { color:var(--text); }
+.hero > * { min-width:0; }
+.hero { display:grid; grid-template-columns:1.1fr .9fr; gap:40px; align-items:center; padding:44px 0 70px; }
+.tag { display:inline-block; font-size:13px; font-weight:700; letter-spacing:.04em; text-transform:uppercase; color:#1c2600; background:var(--lime); padding:6px 12px; border-radius:999px; }
+h1 { font-size:clamp(36px, 5.4vw, 60px); line-height:1.06; margin:18px 0 16px; letter-spacing:-.02em; }
+h1 span { background:linear-gradient(90deg, #a48bff, var(--pink)); -webkit-background-clip:text; background-clip:text; color:transparent; }
+.lead { font-size:19px; color:var(--muted); max-width:520px; margin:0 0 28px; }
+.stores { display:flex; flex-wrap:wrap; gap:14px; }
+.store { display:flex; align-items:center; gap:12px; min-width:200px; padding:12px 20px; border-radius:14px; background:#0d0c1c; border:1px solid var(--line); text-decoration:none; }
+a.store:hover { border-color:var(--brand); transform:translateY(-1px); }
+.store svg { width:28px; height:28px; flex:none; }
+.store small { display:block; font-size:11.5px; color:var(--muted); line-height:1.2; }
+.store b { display:block; font-size:18px; line-height:1.2; }
+.store.soon { opacity:.78; cursor:default; }
+.hint { margin-top:14px; font-size:14px; color:var(--muted); }
+.phone { justify-self:center; width:min(300px, 78vw); padding:10px; border-radius:44px; background:#0b0a18; border:1px solid #4a4585; box-shadow:0 30px 80px rgba(124,92,255,.45), 0 10px 30px rgba(0,0,0,.5); }
+.phone img { display:block; width:100%; height:auto; aspect-ratio:414 / 900; object-fit:cover; border-radius:34px; }
+section { padding:64px 0; }
+h2 { font-size:clamp(26px, 3.4vw, 36px); margin:0 0 10px; letter-spacing:-.01em; }
+.sub { color:var(--muted); margin:0 0 34px; max-width:640px; }
+.grid { display:grid; grid-template-columns:repeat(3, 1fr); gap:18px; }
+.card { background:var(--card); border:1px solid var(--line); border-radius:20px; padding:24px; }
+.card h3 { margin:14px 0 6px; font-size:19px; }
+.card p { margin:0; color:var(--muted); font-size:16px; }
+.num { width:40px; height:40px; border-radius:12px; display:grid; place-items:center; font-weight:800; background:linear-gradient(135deg, #7c5cff, var(--pink)); }
+.ico { width:44px; height:44px; border-radius:14px; display:grid; place-items:center; background:rgba(182,255,59,.14); color:var(--lime); }
+.ico svg { width:24px; height:24px; }
+.chips { display:flex; flex-wrap:wrap; gap:10px; }
+.chips span { padding:9px 16px; border-radius:999px; background:var(--card); border:1px solid var(--line); font-size:15px; }
+.cta { text-align:center; border-radius:28px; padding:48px 24px; background:linear-gradient(135deg, #5b3df0, #d8387a); }
+.cta p { color:#f3e9ff; margin:0 0 24px; }
+.cta .stores { justify-content:center; }
+footer { border-top:1px solid var(--line); padding:26px 0 40px; color:var(--muted); font-size:14px; }
+footer .wrap { display:flex; flex-wrap:wrap; gap:10px 22px; align-items:center; }
+footer a { text-decoration:none; } footer a:hover { color:var(--text); }
+footer span { margin-right:auto; }
+@media (max-width:860px) { .hero { grid-template-columns:1fr; text-align:center; padding-top:20px; } .lead { margin-inline:auto; } .stores { justify-content:center; } .grid { grid-template-columns:1fr; } nav a.link.hide { display:none; } }
+</style>
+</head>
+<body>
+<div class="glow">
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="./"><img src="logo.svg" alt="">Prank Call AI</a>
+      <a class="link hide" href="#how">How it works</a>
+      <a class="link hide" href="#safe">Safety</a>
+      <a class="link" href="contact.html">Contact</a>
+    </nav>
+    <div class="hero">
+      <div>
+        <span class="tag">AI comedy calls</span>
+        <h1>Prank your friends with a <span>funny AI call</span></h1>
+        <p class="lead">Pick a character, enter your friend's number, and an AI voice makes a short, harmless comedy call.
+        You get the recording to laugh at together.</p>
+        <div class="stores"><span class="store soon" aria-disabled="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z" fill="#b6ff3b"/></svg><span><small>Coming soon to</small><b>Google Play</b></span></span><span class="store soon" aria-disabled="true"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3" fill="none" stroke="#fff" stroke-width="2"/><circle cx="12" cy="18" r="1.2" fill="#fff"/></svg><span><small>Coming soon to</small><b>App Store</b></span></span></div>
+        <p class="hint">The app is on its way to the stores. Check back soon.</p>
+      </div>
+      <div class="phone"><img src="app-home.png" alt="The Prank Call AI home screen with a list of comedy characters" width="414" height="900"></div>
+    </div>
+  </div>
+</div>
+
+<section id="how"><div class="wrap">
+  <h2>How it works</h2>
+  <p class="sub">From idea to laugh in about a minute.</p>
+  <div class="grid">
+    <div class="card"><div class="num">1</div><h3>Pick a character</h3><p>A pizza driver with forty pineapple pizzas, an overdramatic ex, an alien next door, and many more.</p></div>
+    <div class="card"><div class="num">2</div><h3>Enter a number</h3><p>Add your friend's name and an inside joke if you like. Call now or schedule it for later.</p></div>
+    <div class="card"><div class="num">3</div><h3>Get the recording</h3><p>The call lasts up to 58 seconds. When it ends, the recording is ready in the app.</p></div>
+  </div>
+</div></section>
+
+<section id="characters" style="padding-top:0"><div class="wrap">
+  <h2>Characters for every friend</h2>
+  <p class="sub">New ones are added regularly, in English and Urdu.</p>
+  <div class="chips"><span>Pizza Delivery Gone Wrong</span><span>Alien Next Door</span><span>Overdramatic Ex</span><span>Totally Real Lottery</span><span>Grumpy Grandpa</span><span>Robot Customer Care</span><span>Lost Tourist</span><span>Pet Psychic</span><span>Time Traveler</span><span>Nosy Neighbor</span><span>Strict Teacher</span><span>Poetry Boyfriend</span></div>
+</div></section>
+
+<section id="safe" style="padding-top:0"><div class="wrap">
+  <h2>Funny, never harmful</h2>
+  <p class="sub">The calls are built to make people laugh, not to scare or trick them.</p>
+  <div class="grid">
+    <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.500-1-8-4-8-9V6l8-3z"/><path d="M9 12l2 2 4-4"/></svg></div><h3>Honest by design</h3><p>Every call says it is recorded at the start and reveals that it was an AI comedy call before it ends.</p></div>
+    <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M5.600 5.600l12.800 12.800"/></svg></div><h3>No fake authorities</h3><p>Characters never pretend to be police, banks, hospitals or real companies, and never ask for money or personal details.</p></div>
+    <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 8-3 8h18s-3-1-3-8"/><path d="M3 3l18 18"/></svg></div><h3>Stop means stop</h3><p>If the person asks to stop, the call ends with an apology and their number is blocked. Anyone can <a href="contact.html">ask us</a> to block a number.</p></div>
+  </div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+  <div class="cta">
+    <h2>Ready for a laugh?</h2>
+    <p>Hear a sample of every character in the app.</p>
+    <div class="stores"><span class="store soon" aria-disabled="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z" fill="#b6ff3b"/></svg><span><small>Coming soon to</small><b>Google Play</b></span></span><span class="store soon" aria-disabled="true"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3" fill="none" stroke="#fff" stroke-width="2"/><circle cx="12" cy="18" r="1.2" fill="#fff"/></svg><span><small>Coming soon to</small><b>App Store</b></span></span></div>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <span>&copy; 2026 Prank Call AI</span>
+  <a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a><a href="contact.html">Contact us</a>
+</div></footer>
+</body>
+</html>
